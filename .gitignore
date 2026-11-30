@@ -1,0 +1,24 @@
+# Bytecode / compilados
+__pycache__/
+*.py[cod]
+*$py.class
+*.class
+*.jar
+
+# Ambientes virtuais e IDEs
+.venv/
+venv/
+env/
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Arquivos temporários do Audacity / Word
+*.aup3-wal
+*.aup3-shm
+~$*.docx
+~$*.pdf
