@@ -1,0 +1,15 @@
+paradigma,linguagem,efeito,media_ms,desvio_padrao_ms,min_ms,max_ms,rodadas,status
+Imperativo,Python,ganho,61.397,8.591,51.780,81.639,15,medido
+Imperativo,Python,fade,22.921,3.771,18.871,30.080,15,medido
+Imperativo,Python,delay,362.040,32.318,328.766,453.153,15,medido
+Imperativo,Python,cadeia_completa,431.605,43.722,388.211,521.349,15,medido
+Funcional,Python,ganho,237.924,25.225,202.613,282.654,15,medido
+Funcional,Python,fade,161.036,15.128,140.650,188.413,15,medido
+Funcional,Python,delay,814.187,42.918,739.316,895.264,15,medido
+Funcional,Python,normalizacao,128.715,18.711,107.694,163.350,15,medido
+Funcional,Python,cadeia_completa,1235.465,66.659,1139.118,1355.850,15,medido
+Orientado a Objetos,Java,ganho,,,,,,pendente
+Orientado a Objetos,Java,fade,,,,,,pendente
+Orientado a Objetos,Java,delay,,,,,,pendente
+Orientado a Objetos,Java,filtro,,,,,,pendente
+Orientado a Objetos,Java,cadeia_completa,,,,,,pendente
