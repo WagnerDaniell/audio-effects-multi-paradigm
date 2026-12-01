@@ -1,0 +1,36 @@
+{
+  "paradigma": "Imperativo (Python 3.12 - mutacao in-place)",
+  "loc_modulo_completo": 171,
+  "amostras_processadas": 705600,
+  "sample_rate_hz": 44100,
+  "tempos_execucao": {
+    "ganho": {
+      "media_ms": 46.235,
+      "desvio_padrao_ms": 1.573,
+      "min_ms": 43.959,
+      "max_ms": 50.081,
+      "rodadas": 15
+    },
+    "fade": {
+      "media_ms": 21.327,
+      "desvio_padrao_ms": 0.671,
+      "min_ms": 20.597,
+      "max_ms": 23.036,
+      "rodadas": 15
+    },
+    "delay": {
+      "media_ms": 309.494,
+      "desvio_padrao_ms": 4.071,
+      "min_ms": 304.409,
+      "max_ms": 319.095,
+      "rodadas": 15
+    },
+    "cadeia_completa": {
+      "media_ms": 367.048,
+      "desvio_padrao_ms": 3.297,
+      "min_ms": 361.574,
+      "max_ms": 374.754,
+      "rodadas": 15
+    }
+  }
+}
