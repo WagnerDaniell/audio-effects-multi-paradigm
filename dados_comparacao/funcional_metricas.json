@@ -1,0 +1,43 @@
+{
+  "paradigma": "Funcional (Python 3.12 - funcoes puras, map/reduce/compose)",
+  "loc_modulo_completo": 156,
+  "amostras_processadas": 705600,
+  "sample_rate_hz": 44100,
+  "tempos_execucao": {
+    "ganho": {
+      "media_ms": 313.709,
+      "desvio_padrao_ms": 19.944,
+      "min_ms": 280.54,
+      "max_ms": 347.655,
+      "rodadas": 15
+    },
+    "normalizacao": {
+      "media_ms": 142.932,
+      "desvio_padrao_ms": 15.922,
+      "min_ms": 118.529,
+      "max_ms": 168.76,
+      "rodadas": 15
+    },
+    "fade": {
+      "media_ms": 188.385,
+      "desvio_padrao_ms": 22.522,
+      "min_ms": 150.528,
+      "max_ms": 233.883,
+      "rodadas": 15
+    },
+    "delay": {
+      "media_ms": 874.122,
+      "desvio_padrao_ms": 66.953,
+      "min_ms": 792.778,
+      "max_ms": 985.03,
+      "rodadas": 15
+    },
+    "cadeia_completa": {
+      "media_ms": 1383.827,
+      "desvio_padrao_ms": 94.13,
+      "min_ms": 1252.392,
+      "max_ms": 1555.136,
+      "rodadas": 15
+    }
+  }
+}
