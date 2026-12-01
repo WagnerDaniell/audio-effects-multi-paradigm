@@ -46,8 +46,8 @@ public class AudioWavIO {
 
         ByteBuffer buffer = ByteBuffer.allocate(amostras.length * 2).order(ByteOrder.LITTLE_ENDIAN);
         for (double amostra : amostras) {
-            double clamped = Math.max(-1.0, Math.min(1.0, amostra));
-            short pcm = (short) Math.round(clamped * 32767.0);
+            long arredondado = Math.round(amostra * 32768.0);
+            short pcm = (short) Math.max(-32768L, Math.min(32767L, arredondado));
             buffer.putShort(pcm);
         }
 

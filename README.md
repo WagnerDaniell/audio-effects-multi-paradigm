@@ -88,27 +88,19 @@ python codigo/python_funcional/efeitos_funcional.py
 
 ### 3. Java — Paradigma Orientado a Objetos
 ```bash
-javac -d codigo/java_oo/bin codigo/java_oo/*.java
+javac -encoding UTF-8 -d codigo/java_oo/bin codigo/java_oo/*.java
 java -cp codigo/java_oo/bin java_oo.Main
 ```
-*Saídas geradas em `audios/oo/` (`oo_ganho.wav`, `oo_fade.wav`, `oo_delay.wav`, `oo_filtro.wav`, `oo_cadeia.wav`).*
+*Saídas geradas em `audios/oo/` (`oo_ganho.wav`, `oo_fade.wav`, `oo_delay.wav`, `oo_filtro.wav`, `oo_cadeia.wav`) e métricas salvas em `dados_comparacao/oo_metricas.json`.*
 
 ### 4. SWI-Prolog — Paradigma Lógico
 ```bash
-swipl -s codigo/prolog_logico/tempo_musical.pl
+swipl -q -s codigo/prolog_logico/tempo_musical.pl -g executar_validacao_projeto -t halt
 ```
-*Consultas de exemplo disponíveis em `codigo/prolog_logico/consultas_e_resultados.md`.*
+*Consultas interativas e resultados documentados em [`codigo/prolog_logico/consultas_e_resultados.md`](./codigo/prolog_logico/consultas_e_resultados.md).*
 
----
-
-## Benchmark Preliminar — Orientado a Objetos (Java)
-
-Medição obtida sobre `audios/original/audio_original.wav` (`705.600` amostras, `44.100 Hz`, Mono `16-bit`) com **228 LOC** (linhas não vazias em `codigo/java_oo/*.java`):
-
-| Efeito / Operação | Tempo de Execução (ms) | Arquivo Gerado |
-| :--- | :---: | :--- |
-| **Ganho (-6,0 dB)** | `23,245 ms` | `audios/oo/oo_ganho.wav` |
-| **Fade In/Out (2,0 s)** | `9,962 ms` | `audios/oo/oo_fade.wav` |
-| **Delay (500 ms, -6,0 dB, 3 ecos)** | `107,581 ms` | `audios/oo/oo_delay.wav` |
-| **Filtro Passa-Baixas RC (1000 Hz)** | `37,323 ms` | `audios/oo/oo_filtro.wav` |
-| **Rack de Efeitos (Cadeia Completa)** | `186,355 ms` | `audios/oo/oo_cadeia.wav` |
+### 5. Consolidação de Benchmarks e LOC (Todos os Paradigmas)
+```bash
+python dados_comparacao/medir_paradigmas.py
+```
+*Consolida no mesmo relatório os tempos médios (± desvio padrão em 15 rodadas) e a contagem automática de LOC efetivas em [`dados_comparacao/comparacao_paradigmas.md`](./dados_comparacao/comparacao_paradigmas.md) e `.csv`.*
