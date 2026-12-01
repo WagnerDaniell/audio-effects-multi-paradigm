@@ -1,0 +1,18 @@
+{
+  "paradigma": "Orientado a Objetos (Java 21.0.13.1 - interface Efeito e RackDeEfeitos)",
+  "loc_modulo_completo": 339,
+  "amostras_processadas": 705600,
+  "sample_rate_hz": 44100,
+  "ambiente": {
+    "java_version": "21.0.13.1",
+    "jvm": "OpenJDK 64-Bit Server VM",
+    "aquecimentos": 5
+  },
+  "tempos_execucao": {
+    "ganho": { "media_ms": 1.216, "desvio_padrao_ms": 0.099, "min_ms": 1.060, "max_ms": 1.402, "rodadas": 15 },
+    "fade": { "media_ms": 0.775, "desvio_padrao_ms": 0.039, "min_ms": 0.723, "max_ms": 0.868, "rodadas": 15 },
+    "delay": { "media_ms": 23.978, "desvio_padrao_ms": 0.187, "min_ms": 23.780, "max_ms": 24.440, "rodadas": 15 },
+    "filtro": { "media_ms": 2.327, "desvio_padrao_ms": 0.035, "min_ms": 2.285, "max_ms": 2.436, "rodadas": 15 },
+    "cadeia_completa": { "media_ms": 28.494, "desvio_padrao_ms": 0.595, "min_ms": 27.700, "max_ms": 29.676, "rodadas": 15 }
+  }
+}

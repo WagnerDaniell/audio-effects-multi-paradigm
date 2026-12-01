@@ -1,5 +1,5 @@
 paradigma,linguagem,arquivos,loc_efetivas,fonte
 Imperativo,Python,codigo/python_imperativo/efeitos_imperativo.py,171,contagem automática
 Funcional,Python,codigo/python_funcional/efeitos_funcional.py,156,contagem automática
-Orientado a Objetos,Java,codigo/java_oo/,,pendente
+Orientado a Objetos,Java,codigo/java_oo/**/*.java,339,contagem automática (8 arquivos)
 Lógico (informativo),Prolog,codigo/prolog_logico/tempo_musical.pl,62,contagem automática
