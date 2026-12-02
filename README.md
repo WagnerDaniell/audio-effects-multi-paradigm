@@ -33,13 +33,13 @@ O objetivo deste projeto é implementar exatamente as **mesmas transformações 
 
 ## 2. Equipe e Divisão de Responsabilidades
 
-| Integrante | GitHub | E-mail | Frente Principal no Projeto |
-| :--- | :---: | :--- | :--- |
-| **Wagner Daniel Malta Rodrigues** | [`@WagnerDaniell`](https://github.com/WagnerDaniell) | `wagnerdaniell06@gmail.com` | Síntese do áudio base (`120 BPM`), **Paradigma Imperativo (Python)**, **Paradigma Lógico (Prolog)** e consolidação dos benchmarks |
-| **Sidney Cirino de Souza Filho** | [`@SidneyCirinoSF`](https://github.com/SidneyCirinoSF) | `sidneycirinosf@gmail.com` | **Paradigma Funcional (Python)** e arquitetura do script estatístico de comparação (`medir_paradigmas.py`) |
-| **Pedro Henrique Vasconcellos Valença** | [`@PedroValencav2`](https://github.com/PedroValencav2) | `pedrovalenca3@gmail.com` | **Paradigma Orientado a Objetos (Java — `RackDeEfeitos`)** e documentação técnica |
-| **Fabricio Batista de Araújo** | [`@Cibr0`](https://github.com/Cibr0) | `fabriciobatista2005@gmail.com` | Processamento de referência no **Audacity**, capturas comparativas das formas de onda e pacote de mídia (`.zip`) |
-| **Joalison Joaquim da Silva** | [`@Joalison7`](https://github.com/Joalison7) | `joalisonalison970@gmail.com` | Redação científica, diagramação e revisão do artigo no **Modelo Oficial da SBC** (`4 a 6 páginas`) |
+| Integrante | Matrícula | GitHub | E-mail | Frente Principal no Projeto |
+| :--- | :---: | :---: | :--- | :--- |
+| **Wagner Daniel Malta Rodrigues** | `01709352` | [`@WagnerDaniell`](https://github.com/WagnerDaniell) | `wagnerdaniell06@gmail.com` | Síntese do áudio base (`120 BPM`), **Paradigma Imperativo (Python)**, **Paradigma Lógico (Prolog)** e consolidação dos benchmarks |
+| **Sidney Cirino de Souza Filho** | `01153674` | [`@SidneyCirinoSF`](https://github.com/SidneyCirinoSF) | `sidneycirinosf@gmail.com` | **Paradigma Funcional (Python)** e arquitetura do script estatístico de comparação (`medir_paradigmas.py`) |
+| **Pedro Henrique Vasconcellos Valença** | `01705254` | [`@PedroValencav2`](https://github.com/PedroValencav2) | `pedrovalenca3@gmail.com` | **Paradigma Orientado a Objetos (Java — `RackDeEfeitos`)** e documentação técnica |
+| **Fabricio Batista de Araújo** | `01706468` | [`@Cibr0`](https://github.com/Cibr0) | `fabriciobatista2005@gmail.com` | Processamento de referência no **Audacity**, capturas comparativas das formas de onda e pacote de mídia (`.zip`) |
+| **Joalison Joaquim da Silva** | `01704791` | [`@Joalison7`](https://github.com/Joalison7) | `joalisonalison970@gmail.com` | Redação científica, diagramação e revisão do artigo no **Modelo Oficial da SBC** (`4 a 6 páginas`) |
 
 ---
 
